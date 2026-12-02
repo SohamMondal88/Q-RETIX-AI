@@ -207,7 +207,7 @@ export default function ContactPage() {
                     <div>
                       <p className="text-xs sm:text-sm font-medium text-[#33415C]">Office</p>
                       <p className="text-xs sm:text-sm text-[#5A6B82]">
-                        Chandmari Jhil, Kolkata 700150, South 24 Parganas, West Bengal, India
+                        Kolkata 700150, West Bengal, India
                       </p>
                     </div>
                   </div>
